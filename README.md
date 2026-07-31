@@ -11,6 +11,13 @@ TensorFlow/Keras, and deployed as a live web app with Streamlit.
 
 | Name | Registration Number | GitHub Username |
 |---|---|---|
+| Precious Okpo | 23/EG/AE/004 | Precious-Okpo-23-004 |
+| _fill in_ | _fill in_ | _fill in_ |
+| _fill in_ | _fill in_ | _fill in_ |
+| _fill in_ | _fill in_ | _fill in_ |
+| _fill in_ | _fill in_ | _fill in_ |
+| _fill in_ | _fill in_ | _fill in_ |
+| _fill in_ | _fill in_ | _fill in_ |
 | _fill in_ | _fill in_ | _fill in_ |
 | _fill in_ | _fill in_ | _fill in_ |
 | _fill in_ | _fill in_ | _fill in_ |
